@@ -1,0 +1,27 @@
+Início
+   │
+   ▼
+Cadastro
+   │
+   ▼
+Mostra todos os dados
+   │
+   ▼
+Os dados estão corretos?
+   │
+ ┌─┴───────────────┐
+ │                 │
+ ▼                 ▼
+SIM               NÃO
+ │                 │
+ ▼                 ▼
+Cadastro       Deseja cadastrar
+concluído      novamente?
+ │              │
+ │          ┌───┴────┐
+ ▼          ▼        ▼
+Fim        SIM      NÃO
+            │        │
+            ▼        ▼
+       Volta ao      Fecha
+       cadastro     programa
